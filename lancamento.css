@@ -1,0 +1,242 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO GLOBAL */
+body {
+    background: linear-gradient(rgba(19, 20, 25, 0.85), rgba(19, 20, 25, 0.85)),
+                url('https://wallpapers.com/images/hd/manga-pages-yjxwq1kmwmmeg1d6.jpg') repeat center center/cover;
+    color: #E0E0E0;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.header-main {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(28, 29, 36, 0.7);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: #E0E0E0;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #D90416;
+}
+
+/* MENU */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #E0E0E0;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-item:hover {
+    color: #D90416;
+}
+
+/* BOTÃO DESTACADO */
+.highlight {
+    border: 1px solid #D90416;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.highlight:hover {
+    background-color: #D90416;
+    color: white;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    padding: 120px 20px 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* TÍTULOS */
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    margin-top: 2rem;
+    color: #D90416;
+}
+
+/* TEXTO */
+p {
+    color: #8C8C8C;
+    margin-top: 0.5rem;
+}
+
+/* BOTÕES (HOME) */
+.cta-shortcuts {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #D90416;
+    color: white;
+}
+
+.btn-secondary {
+    border: 1px solid #E0E0E0;
+    color: #E0E0E0;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(217, 4, 22, 0.4);
+}
+
+.btn-secondary:hover {
+    background: #E0E0E0;
+    color: #131419;
+}
+
+/* FOOTER */
+.footer-simple {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.8rem;
+    color: #8C8C8C;
+    border-top: 1px solid #1C1D24;
+}
+/* Faz a página ocupar a tela inteira */
+html, body {
+    height: 100%;
+}
+
+/* Organiza tudo em coluna */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Faz o conteúdo crescer */
+main {
+    flex: 1;
+}
+/* Conteúdo */
+main {
+    padding: 120px 20px 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Seção de anime */
+.anime {
+    margin-top: 2rem;
+    background: rgba(28, 29, 36, 0.6);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Imagens */
+.anime img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.anime img:hover {
+    transform: scale(1.03);
+}
+
+/* Títulos */
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: #D90416;
+    margin-top: 1rem;
+}
+
+/* Texto */
+p {
+    color: #8C8C8C;
+}
+/* GRID */
+.anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+/* CARD */
+.anime {
+    background: rgba(28, 29, 36, 0.6);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* IMAGEM */
+.anime img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* TEXTO */
+.anime h2 {
+    padding: 10px;
+    color: #D90416;
+}
+
+.anime p {
+    padding: 0 10px 15px;
+}
+
+/* EFEITO HOVER */
+.anime:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}

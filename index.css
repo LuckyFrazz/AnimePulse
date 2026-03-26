@@ -1,0 +1,213 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORES */
+:root {
+    --bg-dark: #131419;
+    --bg-card: #1C1D24;
+    --accent-red: #D90416;
+    --text-main: #E0E0E0;
+    --text-muted: #8C8C8C;
+    --glass-bg: rgba(28, 29, 36, 0.7);
+}
+
+/* BODY */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(rgba(19,20,25,0.9), rgba(19,20,25,0.9)),
+                url('https://wallpapers.com/images/hd/manga-pages-yjxwq1kmwmmeg1d6.jpg') repeat center center/cover;
+    color: var(--text-main);
+}
+
+/* GRID PRINCIPAL */
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "main aside"
+        "footer footer";
+
+    grid-template-columns: 2.5fr 1fr;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header-main {
+    grid-area: header;
+    position: fixed;
+    width: 100%;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    z-index: 1000;
+}
+
+/* NAVBAR */
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: var(--text-main);
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--accent-red);
+}
+
+/* MENU */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: var(--text-main);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-item:hover {
+    color: var(--accent-red);
+}
+
+.highlight {
+    border: 1px solid var(--accent-red);
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.highlight:hover {
+    background: var(--accent-red);
+    color: white;
+}
+
+/* MAIN */
+.hero-container {
+    grid-area: main;
+    padding: 120px 40px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    max-width: 600px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+}
+
+.hero-content p {
+    margin-top: 1rem;
+    color: var(--text-muted);
+}
+
+/* BOTÕES */
+.cta-shortcuts {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--accent-red);
+    color: white;
+}
+
+.btn-secondary {
+    border: 1px solid var(--text-main);
+    color: var(--text-main);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+}
+
+.btn-secondary:hover {
+    background: var(--text-main);
+    color: var(--bg-dark);
+}
+
+/* SIDEBAR */
+.sidebar {
+    grid-area: aside;
+    margin-top: 100px;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 1rem;
+    color: var(--accent-red);
+}
+
+.sidebar p {
+    background: var(--bg-card);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar p:hover {
+    background: var(--accent-red);
+    color: white;
+}
+
+/* FOOTER */
+.footer-simple {
+    grid-area: footer;
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--bg-card);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .container {
+        grid-template-areas:
+            "header"
+            "main"
+            "aside"
+            "footer";
+
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .sidebar {
+        margin-top: 0;
+    }
+}
